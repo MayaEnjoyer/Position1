@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>Position1</title>
+    <style>
+        * { box-sizing: border-box; }
+        html, body { margin: 0; }
+
+        .stage {
+            position: relative;
+            width: 100vw;
+            height: 840px;
+            border: 2px solid #a47be4;
+        }
+
+        .block {
+            position: absolute;
+            width: 400px;
+            height: 400px;
+        }
+
+        .block--left  { top: 0; left: 0;  background: #e53323; }
+        .block--right { top: 0; right: 0; background: #fff96b; }
+
+        .block--bottom {
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            height: 400px;
+            background: #c6e3e9; 
+        }
+    </style>
+</head>
+<body>
+<div class="stage">
+    <div class="block block--left"></div>
+    <div class="block block--right"></div>
+    <div class="block--bottom"></div>
+</div>
+</body>
+</html>
